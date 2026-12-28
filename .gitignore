@@ -1,0 +1,9 @@
+# Python
+.venv/
+__pycache__/
+
+# Editor
+.vscode/
+
+# Data (large, keep locally)
+*.csv
